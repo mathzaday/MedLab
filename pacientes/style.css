@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #eef2f3;
+    padding: 20px;
+}
+
+h1{
+    color: #333;
+    text-align: center;
+}
+
+.paciente-item{
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.paciente-item h2{
+    margin: 5px 0;
+    color: #0056b3;
+    font-size: 18px;
+}
+
+.paciente-item p{
+    margin: 0;
+    color: #666;
+}

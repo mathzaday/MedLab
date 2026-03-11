@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedLab</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>Med<span>Lab</span></h1>
+        <p>Painel de Controle de Pacientes</p>
+    </header>
+
+    <main id="lista-pacientes" class="container"></main>
+
+    <form action="" id="form-id">
+
+        <div class="nome">
+            <label for="nome-id">Nome do paciente: </label>
+            <input type="text" name="nome-id" id="nome-id" required>
+        </div>
+
+        <div class="sus">
+            <label for="sus-id">Número do sus: </label>
+            <input type="number" name="" id="sus-id" required>
+        </div>
+
+        <div class="dataNascimento">
+            <label for="dataNascimento-id">Data de Nascimento: </label>
+            <input type="date" name="" id="dataNascimento-id" required >
+        </div>
+
+        <div class="telefone">
+            <label for="telefone-id">Telefone: </label>
+            <input type="number" name="" id="telefone-id" required>
+        </div>
+
+        <button type="submit">Post</button>
+
+    </form>
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>

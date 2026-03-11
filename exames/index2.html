@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedLab Post</title>
+    <link rel="stylesheet" href="./style2.css">
+</head>
+<body>
+    
+    <h1>Exames</h1>
+
+    <main id="lista-exames" class="container"></main>
+
+    <form action="" id="form-id">
+
+        <div class="nome">
+            <label for="nome-id">Nome do paciente: </label>
+            <select name="paciente" id="paciente" required></select>
+        </div>
+
+        <div class="exame">
+            <label for="exame-id">Tipo de exame:</label>
+            <input type="text" name="" id="exame-id">
+        </div>
+
+        <div class="resultado">
+            <label for="resultado">Resultado: </label>
+            <input type="text" name="" id="resultado-id" required>
+        </div>
+
+        <div class="dataRealizacao">
+            <label for="dataRealizacao-id">Data de Realização: </label>
+            <input type="date" name="" id="dataRealizacao-id" required >
+        </div>
+
+        <div class="custo">
+            <label for="custo-id">Custo Laboratorial: </label>
+            <input type="number"step="0.01" name="" id="custo-id" required>
+        </div>
+
+        <button type="submit">Post</button>
+
+    </form>
+
+    <script type="module" src="./script2.js"></script>
+</body>
+</html>
